@@ -1,0 +1,205 @@
+
+
+* {
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  direction: rtl;
+  text-align: right;
+}
+
+.get-answer {
+  width: 100%;
+  height: auto;
+  background-color: #f5f6f9;
+}
+
+.get-answer .get-answer-heading {
+  width: 100%;
+  height: auto;
+}
+
+.get-answer .get-answer-heading h3 {
+  text-align: center;
+  padding-top: 30px;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.get-answer .nav-tabs {
+  width: 100%;
+  height: auto;
+  justify-content: center;
+  /* text-align: center; */
+}
+
+.get-answer .nav-tabs ul {
+  display: flex;
+  justify-content: space-between;
+  list-style-type: none;
+}
+
+.get-answer .nav-tabs ul li {
+  background-color: white;
+  padding: 12px;
+  margin-right: 8px;
+  margin-left: 8px;
+  border-radius: 10px !important;
+}
+
+.get-answer .nav-tabs ul li a {
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+
+
+.accordion-button {
+  background-color: #fff;
+  /* color: #0d6efd; */
+  font-weight: bold;
+  font-size: 15px;
+  padding: 1rem 1.5rem;
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* لما العنصر يتفتح */
+.accordion-button:not(.collapsed) {
+  background-color: #0d6efd;
+  color: #fff;
+  box-shadow: none;
+}
+
+/* إضافة أيقونة السهم */
+.accordion-button::after {
+  /* content: "\f078";  */
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  margin-left: 10px;
+  transition: transform 0.3s ease;
+}
+
+/* لما يتفتح يتقلب السهم */
+.accordion-button:not(.collapsed)::after {
+  transform: rotate(180deg);
+}
+
+/* الجسم الداخلي */
+.accordion-body {
+  background-color: #f8f9fa;
+  border-top: 1px solid #dee2e6;
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+/* تنسيق العنصر نفسه */
+.accordion-item {
+  border: none;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* لما يكون مفتوح */
+.accordion-item .accordion-collapse.show {
+  border-top: 1px solid #dee2e6;
+}
+
+
+
+/*  footer */
+
+
+.end-content {
+    width: 100%;
+    height: auto;
+    background-color: #f5f6f9;
+}
+
+.end-content .end-content-info p {
+  
+    font-size: 15px;
+    padding-top: 22px ;
+}
+
+.end-content .end-content-info ul {
+    list-style-type: none;
+    display: flex;
+
+}
+
+.end-content .end-content-info ul li {
+  margin: 0px 6px;
+  font-size: 13px;
+  cursor: pointer;
+} 
+
+.end-content .payment-info h6 {
+  padding-top: 22px;
+  margin-bottom: 10px;
+}
+
+.end-content .payment-info .img-fluid {
+  width: 10%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+
+
+
+
+/* responsive mobile */
+@media (max-width:767px) {
+
+.get-answer .nav-tabs {
+  width: 100%;
+  height: auto;
+  justify-content: center;
+}
+
+/* الأساس */
+.get-answer .nav-tabs ul {
+  display: flex;
+  flex-wrap: wrap; /* مهم عشان ينزلوا لتحت */
+  justify-content: space-between;
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.get-answer .nav-tabs ul li {
+  background-color: white;
+  padding: 12px;
+  margin: 8px;
+  border-radius: 10px !important;
+  flex: 0 0 calc(33.333% - 16px); /* 3 عناصر في الصف */
+  text-align: center;
+}
+
+.get-answer .nav-tabs ul li a {
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 13px;
+  display: block;
+}
+    
+}
+
+
+
+/* responsive tablet */
+@media (min-width:768px)and(max-width:1023px) {
+
+    
+    
+}
